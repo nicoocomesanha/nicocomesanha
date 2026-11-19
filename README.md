@@ -24,7 +24,7 @@ Aquí puedes ver algunos de los laboratorios que voy realizando durante el curso
 * **[Página PokéDex](https://github.com/nicoocomesanha/Pokedex_Lenguaje_De_Marcas):** Aplicación web interactiva desarrollada para el módulo de Lenguajes de Marcas. Consume una base de datos local estructurada en **XML** validada por **DTD**, procesa y filtra los datos dinámicamente con **JavaScript** en el DOM, e incluye un minijuego clásico (*Arkanoid*) renderizado sobre HTML5 Canvas.
 * **[Bastionado de Servidor Samba en Debian 12](https://github.com/nicoocomesanha/debian-samba-hardening-lab)** Despliegue y securización de un servidor de archivos en puerto no estándar (447/TCP), restricción de acceso por subred.
 * **[Active Directory Hybrid Integration](https://github.com/nicoocomesanha/active-directory-hybrid-integration):** Despliegue e integración de una infraestructura híbrida centralizada con Windows Server (`FOMENTO.LOCAL`) dando servicio a clientes heterogéneos (Windows 11 y Ubuntu).
-
+* **[Gateway NAT y Proxy Squid](https://github.com/nicoocomesanha/debian-iptables-squid-gateway):** Gateway perimetral en Debian con enrutamiento IP Forwarding, NAT mediante iptables y proxy transparente Squid con filtrado por ACL. 
 
 ---
 
